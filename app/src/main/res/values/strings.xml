@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Local Photos</string>
+    <string name="tab_photos">Photos</string>
+    <string name="tab_collections">Collections</string>
+    <string name="tab_search">Search</string>
+    <string name="tab_tools">Tools</string>
+    <string name="offline_badge">On-device only</string>
+    <string name="empty_title">Your private offline gallery</string>
+    <string name="empty_subtitle">Import photos or videos from your device, or capture a new moment. Everything stays 100% on your phone with zero cloud sync or accounts.</string>
+    <string name="action_import_media">Import from Device</string>
+    <string name="action_take_photo">Take a Photo</string>
+    <string name="action_load_samples">Add Starter Photos</string>
+    <string name="memories_header">Memories</string>
+    <string name="search_hint">Search photos, tags, albums, dates…</string>
+    <string name="locked_folder_title">Locked Folder</string>
+    <string name="locked_folder_subtitle">Protected locally by a 4-digit PIN. Items here never appear in your main timeline or search.</string>
+    <string name="trash_title">Trash</string>
+    <string name="favorites_title">Favorites</string>
+    <string name="videos_title">Videos</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Local Photos",
+  "description": "Offline-only private photo and video gallery with memories, albums, search, locked folder, collage maker, and built-in photo editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
